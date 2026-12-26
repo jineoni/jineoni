@@ -2,13 +2,11 @@
 
 I use this space to share my code, document analytical workflows, and collaborate on data-driven projects. 
 
-### Tech Stack
-- **Languages:** Python, SQL, R, Java
-- **Data & Platforms**: BigQuery, PostgreSQL, Airflow, GCP, AWS, Docker, Tableau, Git
-- **Statistics & ML**: Statistical Inference, Bayesian Modeling, Predictive Modeling, Time-Series Analysis, Transformers
-
-### Let's Connect & Collaborate
-I'm always open to discussing data analysis, ML-driven problem solving, and research projects.
+### Skills
+- **Languages:** Python, SQL, R, JavaScript
+- **Tools & Platforms:** Airflow, BigQuery, PostgreSQL, Spark, GCP, Docker, Git, Tableau, Looker, Superset
+- **Data Engineering:** ETL Pipelines, Workflow Orchestration, Data Modeling, Data Quality
+- **Data Science & ML:** Statistical Inference, Regression, Time Series Analysis, Machine Learning, Model Evaluation
 
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:jyoon.shin12@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jiyoon-shin-15b196299/)
